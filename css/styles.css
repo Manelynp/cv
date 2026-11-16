@@ -39,20 +39,150 @@ a {
   padding: 24px 20px 40px;
 }
 
+/* =========================
+   PROFILE HEADER
+========================= */
+
 .profile-header {
   margin-bottom: 32px;
+  text-align: center;
 }
 
-.profile-card {
+/* Green horizontal banner */
+
+.profile-banner {
+  width: 100%;
+  height: 125px;
+  background-color: #83a599;
+  position: relative;
+  display: flex;
+  justify-content: center;
+}
+
+/* Profile layout */
+
+.profile-layout {
+  position: absolute;
+  left: 50%;
+  bottom: -10px;
+  transform: translateX(-50%);
+
   display: grid;
-  gap: 28px;
-  grid-template-columns: minmax(220px, 300px) 1fr;
+  grid-template-columns: 1fr 140px 1fr;
   align-items: center;
-  padding: 32px;
-  border-radius: 28px;
-  background: #ffffff;
-  border: 1px solid rgba(47, 98, 111, 0.12);
-  box-shadow: 0 24px 68px rgba(63, 111, 125, 0.12);
+
+  width: 204px;
+  max-width: 100%;
+  gap: 6px;
+}
+
+/* Profile photo */
+
+.profile-photo {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  overflow: hidden;
+
+  border: 4px solid #d8d1a6;
+  background-color: white;
+
+  position: relative;
+  z-index: 2;
+}
+
+.profile-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 50%;
+}
+
+/* Contact icon groups */
+
+.contact-links {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0;
+}
+
+.profile-layout .contact-links {
+  gap: 4px;
+}
+
+.social-icon {
+  display: flex;
+  flex: 0 0 26px;
+  justify-content: center;
+  align-items: center;
+  width: 26px;
+  height: 26px;
+  color: #183c36;
+  border-radius: 50%;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.social-icon .material-symbols-outlined {
+  font-size: 17px;
+  line-height: 1;
+}
+
+.profile-layout .left .social-icon:nth-child(1),
+.profile-layout .left .social-icon:nth-child(4) {
+  position: relative;
+  left: 10px;
+}
+
+.profile-layout .left .social-icon:nth-child(2),
+.profile-layout .left .social-icon:nth-child(3) {
+  position: relative;
+  left: -5px;
+}
+
+.profile-layout .right .social-icon:nth-child(1),
+.profile-layout .right .social-icon:nth-child(4) {
+  position: relative;
+  left: -10px;
+}
+
+.profile-layout .right .social-icon:nth-child(2),
+.profile-layout .right .social-icon:nth-child(3) {
+  position: relative;
+  left: 5px;
+}
+
+.social-icon:hover,
+.social-icon:focus-visible {
+  color: white;
+  transform: scale(1.2);
+}
+
+.social-icon:focus-visible {
+  outline: 2px solid white;
+  outline-offset: 2px;
+}
+
+/* Name and job title */
+
+.profile-heading {
+  padding: 24px 16px 10px;
+}
+
+.profile-heading h1 {
+  margin: 0;
+  font-size: clamp(1.7rem, 3vw, 2.2rem);
+  letter-spacing: -0.03em;
+  color: #163d54;
+}
+
+.profile-heading .eyebrow {
+  margin: 4px 0 0;
+  font-size: 0.85rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: #29707f;
 }
 
 .contact-hero {
@@ -74,20 +204,6 @@ a {
   max-width: 720px;
 }
 
-.profile-photo img {
-  width: 100%;
-  aspect-ratio: 1 / 1;
-  object-fit: cover;
-  border-radius: 28px;
-  /* border: 4px solid rgba(47, 98, 111, 0.12); */
-}
-
-.profile-intro h1 {
-  margin: 0 0 0.75rem;
-  font-size: clamp(2rem, 2.4vw, 2.8rem);
-  letter-spacing: -0.03em;
-  color: #163d54;
-}
 
 .eyebrow {
   margin: 0 0 1rem;
@@ -128,12 +244,12 @@ a {
   transform: translateY(-1px);
 }
 
-.contact-links {
+/* .contact-links {
   display: flex;
   flex-wrap: wrap;
   gap: 12px;
   margin-top: 24px;
-}
+} */
 
 .button {
   display: flex;
@@ -505,5 +621,44 @@ a {
 
   .job h3 {
     font-size: 1rem;
+  }
+
+  .profile-banner {
+    height: 125px;
+  }
+
+  .profile-layout {
+    width: 179px;
+    max-width: 100%;
+    grid-template-columns: 1fr 115px 1fr;
+    gap: 6px;
+    bottom: 4px;
+  }
+
+  .profile-photo {
+    width: 115px;
+    height: 115px;
+  }
+
+  .profile-layout .contact-links {
+    gap: 4px;
+  }
+
+  .social-icon {
+    flex-basis: 24px;
+    width: 24px;
+    height: 24px;
+  }
+
+  .social-icon .material-symbols-outlined {
+    font-size: 16px;
+  }
+
+  .profile-heading {
+    padding-top: 24px;
+  }
+
+  .profile-heading h1 {
+    font-size: 1.7rem;
   }
 }
