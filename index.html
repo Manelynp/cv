@@ -11,51 +11,28 @@
     />
   </head>
   <body>
-    <div class="page-shell">
+    <div class="page-shell" id="top">
+      <!-- Profile header -->
       <header class="profile-header">
         <div class="profile-banner">
+          <figure class="header-profile-photo">
+            <img
+              src="images/manelyn-cv-portrait.png"
+              alt="Professional portrait of Manelyn Paypa"
+            />
+          </figure>
           <nav class="profile-nav" aria-label="Primary">
             <span class="profile-name">
               <a href="index.html">Manelyn Catubay Paypa</a>
             </span>
-            <ul class="nav-list">
-              <li>
-                <a
-                  href="https://www.linkedin.com/in/manelyn-p"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label="LinkedIn"
-                  title="LinkedIn"
-                >
-                  <span class="material-symbols-outlined" aria-hidden="true"
-                    >group</span
-                  >
-                </a>
-              </li>
-              <li>
-                <a
-                  href="https://github.com/Manelynp"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label="GitHub"
-                  title="GitHub"
-                >
-                  <span class="material-symbols-outlined" aria-hidden="true"
-                    >code</span
-                  >
-                </a>
-              </li>
-              <li>
-                <a
-                  href="mailto:manelynpaypa.dev@gmail.com"
-                  aria-label="Email"
-                  title="Email"
-                >
-                  <span class="material-symbols-outlined" aria-hidden="true"
-                    >email</span
-                  >
-                </a>
-              </li>
+            <ul class="header-links">
+              <li><a href="#about">About</a></li>
+              <li><a href="#experience">Experience</a></li>
+              <li><a href="#education">Education</a></li>
+              <li><a href="#languages">Languages</a></li>
+              <li><a href="#skills">Skills</a></li>
+              <li><a href="#projects">Projects</a></li>
+              <li><a href="#contacts">Contact</a></li>
             </ul>
           </nav>
 
@@ -63,130 +40,116 @@
             <div class="profile-heading">
               <h1>Junior Web Developer</h1>
               <p class="hero-summary">
-                Frontend & Backend Development · Web Applications · Digital
-                Solutions
+                Frontend Development | PHP & SQL | Web Applications
               </p>
-              <nav class="section-nav" aria-label="Resume sections">
+              <p class="hero-description">
+                Building responsive websites and practical web applications
+                through formal training, hands-on projects and continuous
+                learning.
+              </p>
+              <div
+                class="hero-badges"
+                role="group"
+                aria-label="Availability and location"
+              >
+                <span class="hero-badge">Open to Junior Web Developer Opportunities</span>
+                <span class="hero-badge">Galicia, Spain · Remote / On-site</span>
+              </div>
+              <nav class="hero-actions" aria-label="Featured actions">
                 <ul>
-                  <li><a href="#about">About</a></li>
-                  <li><a href="#experience">Experience</a></li>
-                  <li><a href="#education">Education</a></li>
-                  <li><a href="#skills">Skills</a></li>
-                  <li><a href="#projects">Projects</a></li>
-                  <li><a href="#contacts">Contact</a></li>
+                  <li>
+                    <a class="hero-action hero-action-primary" href="#projects">
+                      View Projects
+                    </a>
+                  </li>
+                  <li>
+                    <a
+                      class="hero-action hero-action-secondary"
+                      href="file/Manelyn_Paypa_CV_Desarrolladora_Web_Junior.pdf"
+                      download
+                      aria-label="Download CV PDF"
+                      title="Download CV"
+                    >
+                      Download CV
+                    </a>
+                  </li>
                 </ul>
               </nav>
             </div>
-            <figure class="header-profile-photo">
-              <img
-                src="images/manelyn-cv-portrait.png"
-                alt="Professional portrait of Manelyn Paypa"
-              />
-            </figure>
           </div>
         </div>
       </header>
 
+      <!-- Main CV sections -->
       <main class="content-grid">
         <div class="content-stack">
+          <!-- Professional profile -->
           <section class="panel about" id="about">
             <div class="about-layout">
-              <!-- Professional Introduction -->
               <div class="about-content">
                 <div class="about-heading">
                   <p class="about-label">About Me</p>
                   <h2>Professional Profile</h2>
                 </div>
 
-                <div class="about-introduction-grid">
-                  <p class="about-introduction about-introduction-lead">
+                <div class="about-profile-copy">
+                  <p class="about-introduction-lead">
                     I am a Junior Web Developer with formal training in frontend
-                    and backend development, supported by practical experience in
-                    web applications, digitalization, and document processing.
+                    and backend development, complemented by practical
+                    experience in web application development and digitalization
+                    projects.
                   </p>
-                  <p class="about-introduction">
-                    My professional journey began in the Philippines, where I
-                    gained over a decade of experience in quality control,
-                    documentation, and administrative support. These roles helped
-                    me develop a strong sense of responsibility, attention to
-                    detail, and an organized approach to problem-solving.
-                  </p>
-                  <p class="about-introduction">
-                    After relocating to Spain, I decided to pursue my interest in
-                    technology and transition into web development. Through formal
-                    training, independent learning, and practical projects, I have
-                    developed skills in HTML, CSS, JavaScript, PHP, SQL, and web
-                    application development.
-                  </p>
-                  <p class="about-introduction about-introduction-growth">
-                    I am continuing to strengthen my technical knowledge while
-                    seeking opportunities to grow as a web developer and
-                    contribute to real-world projects.
-                  </p>
+                  <div class="about-introduction-details">
+                    <p>
+                      I have developed responsive websites and web applications 
+                      using HTML, CSS, JavaScript, and PHP, working with SQL databases 
+                      through academic assignments, personal projects, and professional internships.
+                    </p>
+                    <p>
+                      Before transitioning into technology, I gained over 10
+                      years of professional experience in quality control,
+                      documentation and administrative operations. This
+                      background strengthened my attention to detail, analytical
+                      thinking and ability to follow technical specifications.
+                    </p>
+                    <p>
+                      I am now looking to grow professionally as a Web
+                      Developer, contribute to real-world projects and continue
+                      expanding my technical skills.
+                    </p>
+                  </div>
                 </div>
 
-                <div class="about-narrative">
-                  <article>
-                    <span class="narrative-number">01</span>
-                    <div>
-                      <h3>Technical foundation</h3>
-                      <p>
-                        Experience developing responsive websites and web
-                        applications using HTML, CSS, JavaScript, PHP, and SQL.
-                      </p>
-                    </div>
-                  </article>
-
-                  <article>
-                    <span class="narrative-number">02</span>
-                    <div>
-                      <h3>Professional perspective</h3>
-                      <p>
-                        Previous experience in quality control, documentation,
-                        digitalization, and administrative operations.
-                      </p>
-                    </div>
-                  </article>
-
-                  <article>
-                    <span class="narrative-number">03</span>
-                    <div>
-                      <h3>Continuous growth</h3>
-                      <p>
-                        Building on formal training and practical projects while expanding my knowledge of web technologies.
-                      </p>
-                    </div>
-                  </article>
-                </div>
-
-                <!-- Professional Highlights -->
                 <div class="about-highlights">
                   <div class="highlight">
                     <span class="material-symbols-outlined" aria-hidden="true"
                       >code</span
                     >
-                    <span class="highlight-title">Development</span>
-                    <span>Frontend & Backend</span>
+                    <span class="highlight-title">Technical foundation</span>
+                    <span>Frontend &amp; backend web development</span>
                   </div>
                   <div class="highlight">
                     <span class="material-symbols-outlined" aria-hidden="true"
                       >location_on</span
                     >
-                    <span class="highlight-title">Professional background</span>
-                    <span>Quality & Digitalization</span>
+                    <span class="highlight-title">Practical experience</span>
+                    <span
+                      >Web development &amp; digitalization internships</span
+                    >
                   </div>
                   <div class="highlight">
                     <span class="material-symbols-outlined" aria-hidden="true"
                       >language</span
                     >
-                    <span class="highlight-title">Languages</span>
-                    <span>Filipino · English · Spanish</span>
+                    <span class="highlight-title">Professional background</span>
+                    <span>Quality control, documentation &amp; operations</span>
                   </div>
                 </div>
               </div>
             </div>
           </section>
 
+          <!-- Professional experience -->
           <section class="panel experience-section" id="experience">
             <div class="experience-heading">
               <p class="experience-eyebrow">Career history</p>
@@ -200,11 +163,11 @@
               <div class="experience-group recent-experiences">
                 <div class="experience-group-heading">
                   <p>Recent experience</p>
-                  <span>2024 – 2026</span>
+                  <span>2026</span>
                 </div>
                 <article class="experience-entry">
                   <div class="experience-meta">
-                    <p class="experience-date">Oct. – Nov. 2026 · 148 hours</p>
+                    <p class="experience-date">Oct. – Nov. 2026</p>
                     <p class="experience-company">INGADE CONNECT, S.L.</p>
                     <p class="experience-location">Ourense, Spain</p>
                   </div>
@@ -214,12 +177,13 @@
                     ></span
                   >
                   <div class="experience-card">
-                    <h3>Digitalization &amp; E-Learning Content Intern</h3>
+                    <h3>
+                      Digitalization &amp; E-Learning Content Intern · 148 hours
+                    </h3>
                     <ul>
                       <li>
-                        Transformed existing Word-based training materials into
-                        interactive PowerPoint presentations using iSpring Suite
-                        11.
+                        Converted existing Word training materials into interactive 
+                        PowerPoint presentations using iSpring Suite 11.
                       </li>
                       <li>
                         Adapted and reorganized text, tables, and diagrams to
@@ -230,15 +194,15 @@
                         maintain consistency across digital learning materials.
                       </li>
                       <li>
-                        Edited presentations by incorporating navigation
-                        elements, animations, and multimedia content.
+                        Enhanced presentations with navigation elements, 
+                        animations, and multimedia content.
                       </li>
                     </ul>
                   </div>
                 </article>
                 <article class="experience-entry">
                   <div class="experience-meta">
-                    <p class="experience-date">Mar. – Apr. 2026 · 140 hours</p>
+                    <p class="experience-date">Mar. – Apr. 2026</p>
                     <p class="experience-company">Evolk Bigo Solutions</p>
                     <p class="experience-location">Vigo, Spain</p>
                   </div>
@@ -246,7 +210,7 @@
                     ><span class="material-symbols-outlined">code</span></span
                   >
                   <div class="experience-card">
-                    <h3>Frontend Developer Intern</h3>
+                    <h3>Frontend Developer Intern · 140 hours</h3>
                     <ul>
                       <li>
                         Developed interactive web features using JavaScript and
@@ -261,16 +225,23 @@
                         form interaction, and document data processing.
                       </li>
                       <li>
-                        Debugged and adapted existing code within an ASP.NET MVC
+                        Debugged and modified existing code in an ASP.NET MVC 
                         application using Visual Studio.
                       </li>
                     </ul>
                   </div>
                 </article>
+              </div>
+
+              <div class="experience-group older-experiences">
+                <div class="experience-group-heading">
+                  <p>Earlier experience</p>
+                  <span>2010 – 2024</span>
+                </div>
 
                 <article class="experience-entry">
                   <div class="experience-meta">
-                    <p class="experience-date">March 2024 · 60 hours</p>
+                    <p class="experience-date">March 2024</p>
                     <p class="experience-company">Ayuntamiento de A Guarda</p>
                     <p class="experience-location">A Guarda, Spain</p>
                   </div>
@@ -280,7 +251,7 @@
                     ></span
                   >
                   <div class="experience-card">
-                    <h3>Administrative/Data Processing Trainee</h3>
+                    <h3>Administrative/Data Processing Trainee · 60 hours</h3>
                     <ul>
                       <li>
                         Assisted with data entry, document processing, and
@@ -294,13 +265,6 @@
                     </ul>
                   </div>
                 </article>
-              </div>
-
-              <div class="experience-group older-experiences">
-                <div class="experience-group-heading">
-                  <p>Earlier experience</p>
-                  <span>2010 – 2022</span>
-                </div>
 
                 <article class="experience-entry">
                   <div class="experience-meta">
@@ -314,19 +278,21 @@
                     ></span
                   >
                   <div class="experience-card">
-                    <h3>Quality Control &amp; Administrative Support</h3>
+                    <h3>
+                      Quality Control &amp; Administrative Support · 11 years
+                    </h3>
                     <ul>
                       <li>
-                        Inspected and verified components, identified defects,
-                        and ensured compliance with quality standards.
+                        Conducted quality inspections and verified compliance
+                        with technical specifications.
                       </li>
                       <li>
-                        Managed reports, documentation, and data tracking using
-                        Excel and internal systems.
+                        Maintained reports, documentation and data tracking
+                        using Excel and internal systems.
                       </li>
                       <li>
-                        Supported administrative operations, process monitoring,
-                        and coordination between departments.
+                        Supported operational coordination and process
+                        monitoring.
                       </li>
                     </ul>
                   </div>
@@ -344,15 +310,11 @@
                     ></span
                   >
                   <div class="experience-card">
-                    <h3>Electronic Assembler</h3>
+                    <h3>Electronic Assembler · 1 year</h3>
                     <ul>
                       <li>
-                        Assembled electronic components onto camera connector
-                        boards following technical instructions.
-                      </li>
-                      <li>
-                        Inspected components, verified specifications, and
-                        identified assembly defects.
+                        Assembled and inspected electronic components, following
+                        technical instructions and quality specifications.
                       </li>
                     </ul>
                   </div>
@@ -361,6 +323,7 @@
             </div>
           </section>
 
+          <!-- Education and certifications -->
           <section class="panel education-section" id="education">
             <div class="experience-heading education-heading">
               <p class="experience-eyebrow">Academic background</p>
@@ -371,399 +334,391 @@
               </p>
             </div>
             <div class="education-list">
-              <div class="education-group spanish-certificates">
+              <div class="education-group web-development-training">
                 <div class="education-group-heading">
                   <div>
-                    <p>Spanish professional certificates</p>
-                    <span>Official Xunta de Galicia training program</span>
+                    <p>Recent Web Development Training</p>
+                    <span>Official AFD training program · Xunta de Galicia</span>
                   </div>
-                  <span class="education-group-count">4 certificates</span>
+                  <span class="education-group-count">2 certificates</span>
                 </div>
-              <article class="education-entry">
-                <div class="education-meta">
-                  <p class="education-date">May–November 2026 · 668 hours</p>
-                </div>
-                <span class="education-marker" aria-hidden="true">
-                  <span class="material-symbols-outlined">code</span>
-                </span>
-                <div class="education-card">
-                  <span class="education-badge">Completed - Certificate pending</span>
-                  <h3>
-                    IFCD0210 – Desenvolvemento de aplicacións con tecnoloxías
-                    web
-                  </h3>
-                  <p class="education-provider">
-                    Centro de Informática Jaime
-                  </p>
-                  <ul>
-                    <li>Client-side and server-side web programming</li>
-                    <li>PHP, SQL, and database access</li>
-                    <li>MVC architecture and web application deployment</li>
-                    <li>Practical application development</li>
-                  </ul>
-                </div>
-              </article>
+                <article class="education-entry">
+                  <div class="education-meta">
+                    <p class="education-date">May–November 2026</p>
+                  </div>
+                  <span class="education-marker" aria-hidden="true">
+                    <span class="material-symbols-outlined">code</span>
+                  </span>
+                  <div class="education-card">
+                    <span class="education-badge"
+                      >Completed - Certificate pending</span
+                    >
+                    <h3>
+                      IFCD0210 – Desenvolvemento de aplicacións con tecnoloxías
+                      web · 668 hours
+                    </h3>
+                    <p class="education-provider">
+                      Centro de Informática Jaime
+                    </p>
+                    <ul>
+                      <li>Client-side and server-side web programming</li>
+                      <li>PHP, SQL, and database access</li>
+                      <li>MVC architecture and web application deployment</li>
+                      <li>Practical application development</li>
+                    </ul>
+                  </div>
+                </article>
 
-              <article class="education-entry">
-                <div class="education-meta">
-                  <p class="education-date">
-                    September 2025–April 2026 · 638 hours
-                  </p>
-                </div>
-                <span class="education-marker" aria-hidden="true">
-                  <span class="material-symbols-outlined">web</span>
-                </span>
-                <div class="education-card">
-                  <span class="education-badge">Completed</span>
-                  <h3>IFCD0110 – Confección e publicación de páxinas web</h3>
-                  <p class="education-provider">
-                    Centro de Informática Jaime
-                  </p>
-                  <ul>
-                    <li>HTML5, CSS3, and JavaScript</li>
-                    <li>DOM manipulation, forms, and validation</li>
-                    <li>Responsive website development</li>
-                    <li>Website testing, optimization, and publishing</li>
-                  </ul>
-                </div>
-              </article>
-
-              <article class="education-entry">
-                <div class="education-meta">
-                  <p class="education-date">
-                    November 2024 – February 2025 · 378 hours
-                  </p>
-                </div>
-                <span class="education-marker" aria-hidden="true">
-                  <span class="material-symbols-outlined">language</span>
-                </span>
-                <div class="education-card">
-                  <span class="education-badge">Completed</span>
-                  <h3>FCOV32 – Key Competencies Level 2 for Professional Certificates</h3>                  
-                  <p class="education-provider">
-                    Centro de Informática Jaime
-                  </p>
-                  <ul>
-                    <li>
-                      Spanish language communication, Galician language communication, and mathematical competence
-                    </li>                    
-                  </ul>
-                </div>
-              </article>
-
-              <article class="education-entry">
-                <div class="education-meta">
-                  <p class="education-date">
-                    October 2023 – March 2024 · 458 hours
-                  </p>
-                </div>
-                <span class="education-marker" aria-hidden="true">
-                  <span class="material-symbols-outlined">text_snippet</span>
-                </span>
-                <div class="education-card">
-                  <span class="education-badge">Completed</span>
-                  <h3>ADGG0508 – Data Entry and Document Processing</h3>                  
-                  <p class="education-provider">
-                    Centro de Informática Jaime
-                  </p>
-                  <ul>
-                    <li>
-                      Training in data entry, document processing, and office-related administrative tasks
-                    </li>                    
-                  </ul>
-                </div>
-              </article>
+                <article class="education-entry">
+                  <div class="education-meta">
+                    <p class="education-date">September 2025–April 2026</p>
+                  </div>
+                  <span class="education-marker" aria-hidden="true">
+                    <span class="material-symbols-outlined">web</span>
+                  </span>
+                  <div class="education-card">
+                    <span class="education-badge">Completed</span>
+                    <h3>
+                      IFCD0110 – Confección e publicación de páxinas web · 638
+                      hours
+                    </h3>
+                    <p class="education-provider">
+                      Centro de Informática Jaime
+                    </p>
+                    <ul>
+                      <li>HTML5, CSS3, and JavaScript</li>
+                      <li>DOM manipulation, forms, and validation</li>
+                      <li>Responsive website development</li>
+                      <li>Website testing, optimization, and publishing</li>
+                    </ul>
+                  </div>
+                </article>
               </div>
 
-              <div class="education-group learning-university">
+              <div class="education-group additional-professional-training">
                 <div class="education-group-heading">
                   <div>
-                    <p>Independent learning &amp; university</p>
-                    <span>Ongoing growth and academic foundation</span>
+                    <p>Additional Professional Training</p>
+                    <span>Official Xunta de Galicia training program</span>
                   </div>
-                  <span class="education-group-count">2 pathways</span>
+                  <span class="education-group-count">2 certificates</span>
                 </div>
-              <article class="education-entry">
-                <div class="education-meta">
-                  <p class="education-date">Independent learning</p>
-                </div>
-                <span class="education-marker" aria-hidden="true">
-                  <span class="material-symbols-outlined">school</span>
-                </span>
-                <div class="education-card">
-                  <span class="education-badge education-badge-current">In progress</span>
-                  <h3>The Complete Full-Stack Web Development Bootcamp</h3>
-                  <p class="education-provider">Udemy · Angela Yu</p>
-                  <ul>
-                    <li>Node.js and Express.js</li>
-                    <li>EJS and server-side rendering</li>
-                    <li>Git and GitHub</li>
-                    <li>Backend exercises and API-related learning</li>
-                  </ul>
-                </div>
-              </article>
+                <article class="education-entry">
+                  <div class="education-meta">
+                    <p class="education-date">November 2024 – February 2025</p>
+                  </div>
+                  <span class="education-marker" aria-hidden="true">
+                    <span class="material-symbols-outlined">language</span>
+                  </span>
+                  <div class="education-card">
+                    <span class="education-badge">Completed</span>
+                    <h3>
+                      FCOV32 – Competencias clave nivel 2 para certificados de
+                      profesionalidade con idioma galego · 378 hours
+                    </h3>
+                  </div>
+                </article>
 
-              <article class="education-entry">
-                <div class="education-meta">
-                  <p class="education-date">University study</p>
+                <article class="education-entry">
+                  <div class="education-meta">
+                    <p class="education-date">October 2023 – March 2024</p>
+                  </div>
+                  <span class="education-marker" aria-hidden="true">
+                    <span class="material-symbols-outlined">text_snippet</span>
+                  </span>
+                  <div class="education-card">
+                    <span class="education-badge">Completed</span>
+                    <h3>
+                      ADGG0508 – Operacións de gravación e tratamento de datos e
+                      documentos · 458 hours
+                    </h3>
+                  </div>
+                </article>
+              </div>
+
+              <div class="education-group learning-path independent-learning">
+                <div class="education-group-heading">
+                  <div>
+                    <p>Independent Learning</p>
+                    <span>Continuous technical development and practical projects</span>
+                  </div>
                 </div>
-                <span class="education-marker" aria-hidden="true">
-                  <span class="material-symbols-outlined">architecture</span>
-                </span>
+                <article class="education-entry">
+                  <div class="education-meta">
+                    <p class="education-date">2023 – Present</p>
+                  </div>
+                  <span class="education-marker" aria-hidden="true">
+                    <span class="material-symbols-outlined">school</span>
+                  </span>
+                  <div class="education-card education-card-course">
+                    <h3>The Complete Full-Stack Web Development Bootcamp</h3>
+                    <p class="education-provider">Udemy · Angela Yu</p>
+                    <div class="learning-stage">
+                      <div class="learning-stage-heading">
+                        <h4>Frontend Development</h4>
+                        <span class="education-badge">Completed</span>
+                      </div>
+                      <ul>
+                        <li>HTML5, CSS3 and responsive web design</li>
+                        <li>
+                          JavaScript fundamentals, DOM manipulation and event
+                          handling
+                        </li>
+                        <li>
+                          Built interactive projects: Drum Kit, Dicee Challenge
+                          and Simon Game
+                        </li>
+                      </ul>
+                    </div>
+                    <div class="learning-stage">
+                      <div class="learning-stage-heading">
+                        <h4>Backend Development</h4>
+                        <span class="education-badge education-badge-current">
+                          In progress
+                        </span>
+                      </div>
+                      <ul>
+                        <li>Node.js and Express.js fundamentals</li>
+                        <li>EJS templates and server-side rendering</li>
+                        <li>Git and GitHub for version control</li>
+                        <li>Working with APIs, Axios and HTTP requests</li>
+                        <li>Backend exercises and practical projects</li>
+                      </ul>
+                    </div>
+                  </div>
+                </article>
+              </div>
 
-                <div class="education-card">
-                  <h3>
-                    Bachelor of Science in Industrial Technology, major in
-                    Drafting Technology
-                  </h3>
-
-                  <p class="education-provider">
-                    Cebu Technological University
-                  </p>
-
-                  <ul>
-                    <li>Completed two years of a four-year degree program; last attended in 2010</li>
-                  </ul>
+              <div class="education-group learning-path university-study">
+                <div class="education-group-heading">
+                  <div>
+                    <p>University Study</p>
+                    <span>Academic background</span>
+                  </div>
                 </div>
-              </article>
+                <article class="education-entry">
+                  <div class="education-meta">
+                    <p class="education-date">University Studies</p>
+                  </div>
+                  <span class="education-marker" aria-hidden="true">
+                    <span class="material-symbols-outlined">architecture</span>
+                  </span>
+                  <div class="education-card">
+                    <h3>
+                      Bachelor of Science in Industrial Technology, major in
+                      Drafting Technology
+                    </h3>
+                    <p class="education-provider">
+                      Cebu Technological University
+                    </p>
+                    <ul>
+                      <li>
+                        Completed two years of a four-year degree program; last
+                        attended in 2010
+                      </li>
+                    </ul>
+                  </div>
+                </article>
               </div>
             </div>
           </section>
 
+          <!-- Languages -->
+          <section class="panel languages-section" id="languages">
+            <div class="experience-heading languages-heading">
+              <p class="experience-eyebrow">Communication</p>
+              <h2>Languages</h2>
+              <p>Language proficiency, with certifications noted where applicable.</p>
+            </div>
+            <div class="language-grid">
+              <article class="language-card">
+                <div class="language-details">
+                  <div class="language-card-heading">
+                    <h3>Filipino</h3>
+                    <span class="language-level">Native</span>
+                  </div>
+                </div>
+              </article>
+              <article class="language-card">
+                <div class="language-details">
+                  <div class="language-card-heading">
+                    <h3>English</h3>
+                    <span class="language-level">B2</span>
+                  </div>
+                  <p class="language-note">CEFR Level B2.2 with Merit</p>
+                </div>
+              </article>
+              <article class="language-card">
+                <div class="language-details">
+                  <div class="language-card-heading">
+                    <h3>Spanish</h3>
+                    <span class="language-level">A2</span>
+                  </div>
+                  <p class="language-note">DELE Certified</p>
+                </div>
+              </article>
+            </div>
+          </section>
+
+          <!-- Skills -->
           <section class="panel skills" id="skills">
             <div class="skills-heading">
-              <p class="experience-eyebrow">Core capabilities</p>
-              <h2>Technical Skills</h2>
+              <p class="experience-eyebrow">Skills built across my journey</p>
+              <h2>What I Bring</h2>
               <p>
-                Development technologies and tools demonstrated through training
-                and practical projects.
+                A combination of web development training, hands-on project
+                work, digital operations, and more than a decade of professional
+                experience.
               </p>
             </div>
             <div class="skills-grid">
-              <section class="skill-card" aria-labelledby="frontend-skills">
-                <h3 id="frontend-skills">Front-End Development</h3>
-                <ul class="skill-list">
-                  <li>
-                    <div class="skill-item-heading">
-                      <span>HTML, CSS, JavaScript</span>
-                      <span class="skill-value">100%</span>
-                    </div>
-                    <div
-                      class="skill-meter"
-                      role="progressbar"
-                      aria-label="HTML, CSS, JavaScript"
-                      aria-valuenow="100"
-                      aria-valuemin="0"
-                      aria-valuemax="100"
-                    >
-                      <span style="width: 100%"></span>
-                    </div>
-                  </li>
-                  <li>
-                    <div class="skill-item-heading">
-                      <span>DOM Manipulation</span>
-                      <span class="skill-value">100%</span>
-                    </div>
-                    <div
-                      class="skill-meter"
-                      role="progressbar"
-                      aria-label="DOM Manipulation"
-                      aria-valuenow="100"
-                      aria-valuemin="0"
-                      aria-valuemax="100"
-                    >
-                      <span style="width: 100%"></span>
-                    </div>
-                  </li>
-                  <li>
-                    <div class="skill-item-heading">
-                      <span>Responsive Design</span>
-                      <span class="skill-value">100%</span>
-                    </div>
-                    <div
-                      class="skill-meter"
-                      role="progressbar"
-                      aria-label="Responsive Design"
-                      aria-valuenow="100"
-                      aria-valuemin="0"
-                      aria-valuemax="100"
-                    >
-                      <span style="width: 100%"></span>
-                    </div>
-                  </li>
-                  <li>
-                    <div class="skill-item-heading">
-                      <span>Form Handling &amp; Validation</span>
-                      <span class="skill-value">80%</span>
-                    </div>
-                    <div
-                      class="skill-meter"
-                      role="progressbar"
-                      aria-label="Form Handling and Validation"
-                      aria-valuenow="80"
-                      aria-valuemin="0"
-                      aria-valuemax="100"
-                    >
-                      <span style="width: 80%"></span>
-                    </div>
-                  </li>
+              <article class="skill-card" aria-labelledby="web-skills">
+                <span
+                  class="material-symbols-outlined skill-icon"
+                  aria-hidden="true"
+                  >web</span
+                >
+                <h3 id="web-skills">Frontend Development</h3>
+                <p class="skill-card-intro">
+                  Creating structured, responsive pages and interactive features
+                  with client-side technologies.
+                </p>
+                <ul class="skill-tags" aria-label="Web development skills">
+                  <li>HTML5</li>
+                  <li>CSS3</li>
+                  <li>JavaScript</li>
+                  <li>DOM manipulation</li>
+                  <li>Responsive design</li>
+                  <li>Forms &amp; validation</li>
                 </ul>
-              </section>
+              </article>
 
-              <section class="skill-card" aria-labelledby="backend-skills">
-                <h3 id="backend-skills">Back-End Development</h3>
-                <ul class="skill-list">
-                  <li>
-                    <div class="skill-item-heading">
-                      <span>PHP</span>
-                      <span class="skill-value">100%</span>
-                    </div>
-                    <div
-                      class="skill-meter"
-                      role="progressbar"
-                      aria-label="PHP"
-                      aria-valuenow="100"
-                      aria-valuemin="0"
-                      aria-valuemax="100"
-                    >
-                      <span style="width: 100%"></span>
-                    </div>
-                  </li>
-                  <li>
-                    <div class="skill-item-heading">
-                      <span>SQL</span>
-                      <span class="skill-value">100%</span>
-                    </div>
-                    <div
-                      class="skill-meter"
-                      role="progressbar"
-                      aria-label="SQL"
-                      aria-valuenow="100"
-                      aria-valuemin="0"
-                      aria-valuemax="100"
-                    >
-                      <span style="width: 100%"></span>
-                    </div>
-                  </li>
-                  <li>
-                    <div class="skill-item-heading">
-                      <span>MySQL / MariaDB</span>
-                      <span class="skill-value">100%</span>
-                    </div>
-                    <div
-                      class="skill-meter"
-                      role="progressbar"
-                      aria-label="MySQL / MariaDB"
-                      aria-valuenow="100"
-                      aria-valuemin="0"
-                      aria-valuemax="100"
-                    >
-                      <span style="width: 100%"></span>
-                    </div>
-                  </li>
-                  <li>
-                    <div class="skill-item-heading">
-                      <span>MVC Architecture</span>
-                      <span class="skill-value">100%</span>
-                    </div>
-                    <div
-                      class="skill-meter"
-                      role="progressbar"
-                      aria-label="MVC Architecture"
-                      aria-valuenow="100"
-                      aria-valuemin="0"
-                      aria-valuemax="100"
-                    >
-                      <span style="width: 100%"></span>
-                    </div>
-                  </li>
-                  <li>
-                    <div class="skill-item-heading">
-                      <span>Basic JSON Handling</span>
-                      <span class="skill-value">60%</span>
-                    </div>
-                    <div
-                      class="skill-meter"
-                      role="progressbar"
-                      aria-label="Basic JSON Handling"
-                      aria-valuenow="60"
-                      aria-valuemin="0"
-                      aria-valuemax="100"
-                    >
-                      <span style="width: 60%"></span>
-                    </div>
-                  </li>
+              <article class="skill-card" aria-labelledby="backend-skills">
+                <span
+                  class="material-symbols-outlined skill-icon"
+                  aria-hidden="true"
+                  >database</span
+                >
+                <h3 id="backend-skills">Back-End Development &amp; Databases</h3>
+                <p class="skill-card-intro">
+                  Building server-side features with PHP and connecting
+                  applications to relational databases.
+                </p>
+                <ul class="skill-tags" aria-label="Back-end and data skills">
+                  <li>PHP</li>
+                  <li>SQL</li>
+                  <li>MySQL &amp; MariaDB</li>
+                  <li>MVC architecture</li>
+                  <li>Database access</li>
                 </ul>
-              </section>
+              </article>
 
-              <section class="skill-card" aria-labelledby="tools-skills">
-                <h3 id="tools-skills">Tools &amp; Technologies</h3>
-                <ul class="skill-list">
-                  <li>
-                    <div class="skill-item-heading">
-                      <span>Git &amp; GitHub (basic)</span>
-                      <span class="skill-value">60%</span>
-                    </div>
-                    <div
-                      class="skill-meter"
-                      role="progressbar"
-                      aria-label="Git and GitHub, basic"
-                      aria-valuenow="60"
-                      aria-valuemin="0"
-                      aria-valuemax="100"
-                    >
-                      <span style="width: 60%"></span>
-                    </div>
-                  </li>
-                  <li>
-                    <div class="skill-item-heading">
-                      <span>VS Code, XAMPP</span>
-                      <span class="skill-value">100%</span>
-                    </div>
-                    <div
-                      class="skill-meter"
-                      role="progressbar"
-                      aria-label="VS Code and XAMPP"
-                      aria-valuenow="100"
-                      aria-valuemin="0"
-                      aria-valuemax="100"
-                    >
-                      <span style="width: 100%"></span>
-                    </div>
-                  </li>
-                  <li>
-                    <div class="skill-item-heading">
-                      <span>Debugging &amp; Troubleshooting</span>
-                      <span class="skill-value">80%</span>
-                    </div>
-                    <div
-                      class="skill-meter"
-                      role="progressbar"
-                      aria-label="Debugging and Troubleshooting"
-                      aria-valuenow="80"
-                      aria-valuemin="0"
-                      aria-valuemax="100"
-                    >
-                      <span style="width: 80%"></span>
-                    </div>
-                  </li>
+              <article class="skill-card" aria-labelledby="tools-skills">
+                <span
+                  class="material-symbols-outlined skill-icon"
+                  aria-hidden="true"
+                  >build</span
+                >
+                <h3 id="tools-skills">Development Tools</h3>
+                <p class="skill-card-intro">
+                  Tools for version control, coding, and running local
+                  development environments.
+                </p>
+                <ul class="skill-tags" aria-label="Tools and workflows">
+                  <li>Git</li>
+                  <li>GitHub</li>
+                  <li>VS Code</li>
+                  <li>Visual Studio</li>
+                  <li>XAMPP</li>
                 </ul>
-              </section>
+              </article>
+
+              <article class="skill-card" aria-labelledby="digital-skills">
+                <span
+                  class="material-symbols-outlined skill-icon"
+                  aria-hidden="true"
+                  >auto_awesome</span
+                >
+                <h3 id="digital-skills">Document &amp; Digital Solutions</h3>
+                <p class="skill-card-intro">
+                  Processing PDFs and transforming source materials into clear
+                  digital presentations and learning content.
+                </p>
+                <ul
+                  class="skill-tags"
+                  aria-label="Digital content and document skills"
+                >
+                  <li>PDF.js</li>
+                  <li>pdf-lib</li>
+                  <li>iSpring Suite 11</li>
+                  <li>Document Processing</li>
+                  <li>PowerPoint</li>
+                  <li>Digitalization</li>
+                </ul>
+              </article>
+
+              <article class="skill-card" aria-labelledby="professional-skills">
+                <span
+                  class="material-symbols-outlined skill-icon"
+                  aria-hidden="true"
+                  >fact_check</span
+                >
+                <h3 id="professional-skills">Additional Professional Skills</h3>
+                <p class="skill-card-intro">
+                  Applying problem-solving and attention to detail to quality
+                  control, documentation, reporting, and process monitoring.
+                </p>
+                <ul class="skill-tags" aria-label="Professional strengths">
+                  <li>Quality Control</li>
+                  <li>Technical Documentation</li>
+                  <li>Attention to detail</li>
+                  <li>Problem-solving</li>
+                  <li>Excel Reporting</li>
+                  <li>Process Monitoring</li>
+                </ul>
+              </article>
+
+              <article
+                class="skill-card skill-card-learning"
+                aria-labelledby="learning-skills"
+              >
+                <span
+                  class="material-symbols-outlined skill-icon"
+                  aria-hidden="true"
+                  >school</span
+                >
+                <h3 id="learning-skills">Currently Learning</h3>
+                <p class="skill-card-intro">
+                  Expanding my server-side knowledge through ongoing study of
+                  Node.js, Express.js, EJS, and API concepts.
+                </p>
+                <ul
+                  class="skill-tags"
+                  aria-label="Skills currently being learned"
+                >
+                  <li>Node.js</li>
+                  <li>Express.js</li>
+                  <li>EJS</li>
+                  <li>APIs</li>
+                </ul>
+              </article>
             </div>
           </section>
 
+          <!-- Selected projects -->
           <section class="panel projects-section" id="projects">
             <div class="experience-heading projects-heading">
               <p class="experience-eyebrow">Selected work</p>
               <h2>Projects</h2>
               <p>
-                A selection of practical applications and websites that
-                demonstrate my development skills.
+                Projects demonstrating my experience with web applications,
+                document processing, responsive design, and interactive
+                JavaScript.
               </p>
             </div>
 
             <div class="projects-grid">
-              <article class="project-card">
+              <article class="project-card project-card-featured">
                 <img
                   src="images/OJalinheiro.PNG"
                   alt="O Jalinheiro application preview"
@@ -771,10 +726,37 @@
 
                 <div class="project-content">
                   <h3>O Jalinheiro</h3>
-                  <span>Backend Development</span>
+                  <span>Featured project</span>
+                  <h4>Farm Management Web Application</h4>
                   <p>
-                    Farm management web application built with PHP and MySQL.
+                    A farm management application for tracking farm records,
+                    chickens, breeds, and egg production, built with PHP and
+                    MySQL.
                   </p>
+                  <ul class="skill-tags" aria-label="O Jalinheiro technologies">
+                    <li>PHP</li>
+                    <li>MySQL</li>
+                    <li>SQL</li>
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JavaScript</li>
+                  </ul>
+                  <div class="project-actions">
+                    <a
+                      class="project-link project-link-primary"
+                      href="https://manelyn-ojalinheiro.infinityfree.me/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >Live Demo</a
+                    >
+                    <a
+                      class="project-link project-link-secondary"
+                      href="https://github.com/Manelynp/O-Jalinheiro"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >GitHub</a
+                    >
+                  </div>
                 </div>
               </article>
 
@@ -787,7 +769,28 @@
                 <div class="project-content">
                   <h3>VisorPDF</h3>
                   <span>Internship Project</span>
-                  <p>PDF form editor and data processing application.</p>
+                  <h4>PDF Form Editor & Data Processing Tool</h4>
+                  <p>
+                    An application I contributed to during my internship for
+                    viewing PDFs, interacting with forms, and processing
+                    document data.
+                  </p>
+                  <ul class="skill-tags" aria-label="VisorPDF technologies">
+                    <li>C#</li>
+                    <li>ASP.NET MVC</li>
+                    <li>JavaScript</li>
+                    <li>PDF.js</li>
+                    <li>pdf-lib</li>
+                  </ul>
+                  <div class="project-actions">
+                    <a
+                      class="project-link project-link-secondary"
+                      href="https://github.com/Manelynp/VisorPDF"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >GitHub</a
+                    >
+                  </div>
                 </div>
               </article>
 
@@ -799,10 +802,34 @@
 
                 <div class="project-content">
                   <h3>Isla Viajes & Aventuras</h3>
-                  <span>Frontend Development</span>
+                  <span>Frontend project</span>
+                  <h4>Responsive Travel Agency Website</h4>
                   <p>
-                    Responsive travel agency website with interactive features.
+                    A responsive travel website presenting destinations with
+                    interactive features, forms, and pricing calculations.
                   </p>
+                  <ul class="skill-tags" aria-label="Isla Viajes technologies">
+                    <li>HTML5</li>
+                    <li>CSS3</li>
+                    <li>JavaScript</li>
+                    <li>Responsive Design</li>
+                  </ul>
+                  <div class="project-actions">
+                    <a
+                      class="project-link project-link-primary"
+                      href="https://islaviajesyaventuras.netlify.app/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >Live Demo</a
+                    >
+                    <a
+                      class="project-link project-link-secondary"
+                      href="https://github.com/Manelynp/agencia-viajes"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >GitHub</a
+                    >
+                  </div>
                 </div>
               </article>
 
@@ -813,11 +840,37 @@
                 />
 
                 <div class="project-content">
-                  <h3>Simon Challenge</h3>
+                  <h3>Simon Game Challenge</h3>
                   <span>JavaScript Project</span>
+                  <h4>Interactive Memory Game</h4>
                   <p>
-                    Interactive memory game developed during Angela Yu's course.
+                    A browser-based memory game that challenges players 
+                    to repeat an increasingly complex sequence of colors 
+                    and sounds, built with JavaScript, DOM manipulation, 
+                    and event handling.
                   </p>
+                  <ul class="skill-tags" aria-label="Simon Challenge technologies">
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JavaScript</li>
+                    <li>DOM</li>
+                  </ul>
+                  <div class="project-actions">
+                    <a
+                      class="project-link project-link-primary"
+                      href="https://manelyn-simon-game.netlify.app/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >Live Demo</a
+                    >
+                    <a
+                      class="project-link project-link-secondary"
+                      href="https://github.com/Manelynp/Simon-Game-Challenge"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >GitHub</a
+                    >
+                  </div>
                 </div>
               </article>
             </div>
@@ -834,59 +887,116 @@
             </div>
           </section>
 
+          <!-- Contact -->
           <section class="panel contact-section" id="contacts">
             <div class="contact-heading">
-              <p class="experience-eyebrow">Let&apos;s connect</p>
-              <h2>Contact</h2>
+              <p class="experience-eyebrow">LET&apos;S WORK TOGETHER</p>
+              <h2>Have a project or opportunity in mind?</h2>
+              <p>
+                I&apos;m interested in Junior Web Developer opportunities where
+                I can contribute, learn, and grow. I&apos;d love to hear from
+                you.
+              </p>
             </div>
-            <div class="contact-icon-links" aria-label="Contact links">
+            <div class="contact-actions">
               <a
+                class="contact-email"
                 href="mailto:manelynpaypa.dev@gmail.com"
                 aria-label="Email Manelyn"
                 title="Email"
               >
                 <span class="material-symbols-outlined" aria-hidden="true"
-                  >email</span
+                  >mail</span
+                >
+                <span class="contact-email-copy">
+                  <span class="contact-link-label">Email me</span>
+                  <strong>manelynpaypa.dev@gmail.com</strong>
+                </span>
+                <span
+                  class="material-symbols-outlined contact-email-arrow"
+                  aria-hidden="true"
+                  >arrow_outward</span
                 >
               </a>
-              <a
-                href="tel:+34611582075"
-                aria-label="Call Manelyn"
-                title="Phone"
+              <div
+                class="contact-quick-links"
+                role="group"
+                aria-label="More ways to connect"
               >
-                <span class="material-symbols-outlined" aria-hidden="true"
-                  >phone</span
+                <a class="contact-quick-link" href="tel:+34611582075">
+                  <span class="material-symbols-outlined" aria-hidden="true"
+                    >phone</span
+                  >
+                  <span>Phone</span>
+                </a>
+                <a
+                  class="contact-quick-link"
+                  href="https://www.linkedin.com/in/manelyn-p"
+                  target="_blank"
+                  rel="noopener noreferrer"
                 >
-              </a>
-              <a
-                href="https://www.linkedin.com/in/manelyn-p"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="LinkedIn"
-                title="LinkedIn"
-              >
-                <span class="material-symbols-outlined" aria-hidden="true"
-                  >group</span
+                  <span class="material-symbols-outlined" aria-hidden="true"
+                    >group</span
+                  >
+                  <span>LinkedIn</span>
+                </a>
+                <a
+                  class="contact-quick-link"
+                  href="https://github.com/Manelynp"
+                  target="_blank"
+                  rel="noopener noreferrer"
                 >
-              </a>
-              <a
-                href="https://github.com/Manelynp"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="GitHub"
-                title="GitHub"
-              >
-                <span class="material-symbols-outlined" aria-hidden="true"
-                  >code</span
+                  <span class="material-symbols-outlined" aria-hidden="true"
+                    >code</span
+                  >
+                  <span>GitHub</span>
+                </a>
+                <a
+                  class="contact-quick-link"
+                  href="file/Manelyn_Paypa_CV_Desarrolladora_Web_Junior.pdf"
+                  download
                 >
-              </a>
+                  <span class="material-symbols-outlined" aria-hidden="true"
+                    >download</span
+                  >
+                  <span>Download CV</span>
+                </a>
+              </div>
             </div>
           </section>
         </div>
       </main>
 
+      <!-- Footer -->
       <footer class="site-footer">
-        <p>&copy; <span id="year"></span> Manelyn. All rights reserved.</p>
+        <div class="footer-main">
+          <a
+            class="footer-brand"
+            href="#top"
+            aria-label="Manelyn Paypa, back to top"
+          >
+            <span class="footer-brand-mark" aria-hidden="true">&lt;/&gt;</span>
+            <strong>Manelyn Paypa</strong>
+          </a>
+          <nav class="footer-nav" aria-label="Footer navigation">
+            <a href="#about">About</a>
+            <a href="#experience">Experience</a>
+            <a href="#education">Education</a>
+            <a href="#languages">Languages</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contacts">Contact</a>
+          </nav>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; <span id="year"></span> Manelyn Paypa. All rights reserved.</p>
+          <a class="footer-top-link" href="#top">
+            Back to top
+            <span class="material-symbols-outlined" aria-hidden="true"
+              >arrow_upward</span
+            >
+          </a>
+        </div>
       </footer>
     </div>
 
