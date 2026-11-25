@@ -16,6 +16,12 @@ It was created during my HTML course and serves as a foundation for improving my
 - Hobbies section
 - Simple and clean design
 
+🌐 Language Versions
+
+- English: `index.html`
+- Spanish: `es/index.html`
+- Both pages share `css/styles.css` and `js/main.js`. Keep translated CV content in the corresponding HTML page.
+
 🛠️ Technologies Used
 
 - HTML5
