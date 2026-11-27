@@ -1,39 +1,45 @@
-💼 Personal CV Website
+# 💼 Personal CV Website
 
-This is my personal CV website built using HTML and CSS as part of my web development learning journey.
+My personal online CV, showcasing my professional background, education, technical skills, projects, and work experience as a Junior Web Developer.
 
-📌 About the Project
+## 📌 About the Project
 
-This project represents my online curriculum vitae, where I present my background, skills, and experience as a junior web developer.
+This website serves as my online curriculum vitae, providing an overview of my professional journey, qualifications, and web development experience.
 
-It was created during my HTML course and serves as a foundation for improving my frontend development skills.
+It is designed to present my CV in a clear and accessible format, with separate English and Spanish versions.
 
-🚀 Features
+## 🚀 Features
 
-- Personal profile section
+- Personal profile and professional summary
 - Work experience
-- Contact page
-- Hobbies section
-- Simple and clean design
+- Professional training and education
+- Technical skills and language proficiency
+- Featured web development projects
+- Contact information
+- English and Spanish versions
+- Responsive design
 
-🌐 Language Versions
+## 🌐 Language Versions
 
-- English: `index.html`
-- Spanish: `es/index.html`
-- Both pages share `css/styles.css` and `js/main.js`. Keep translated CV content in the corresponding HTML page.
+- **English:** `index.html`
+- **Spanish:** `es/index.html`
+- Both versions share the same stylesheets (`css/styles.css`) and JavaScript functionality (`js/main.js`). CV content is maintained separately in each HTML file.
 
-🛠️ Technologies Used
+## 🛠️ Technologies Used
 
 - HTML5
 - CSS3
+- JavaScript
 
-🌐 Live Preview
+## 🌐 Live Preview
 
-👉 
+👉 [View My Online CV](YOUR_GITHUB_PAGES_URL)
 
+## 🙋‍♀️ Author
 
-🙋‍♀️ Author
-
-Manelyn C. Paypa
+**Manelyn C. Paypa**
 
 Junior Web Developer
+
+- GitHub: [Manelynp](https://github.com/Manelynp)
+- LinkedIn: [Manelyn Paypa](https://www.linkedin.com/in/manelyn-p/)
