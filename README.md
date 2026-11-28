@@ -33,7 +33,7 @@ It is designed to present my CV in a clear and accessible format, with separate 
 
 ## 🌐 Live Preview
 
-👉 [View My Online CV](YOUR_GITHUB_PAGES_URL)
+👉 [View My Online CV](https://manelynp.github.io/cv/)
 
 ## 🙋‍♀️ Author
 
